@@ -1,8 +1,8 @@
 Technical Debt
-https://www.codacy.com/app/github_65/stockmarketview/dashboard?bid=4489654
+https://www.codacy.com/app/github_65/pension-risk-management-system/dashboard?bid=4489654
 
 CI Server
-https://travis-ci.org/leonarduk/stockmarketview
+https://travis-ci.org/leonarduk/pension-risk-management-system
 
 Kanban
-https://huboard.com/leonarduk/stockmarketview/
+https://huboard.com/leonarduk/pension-risk-management-system/
