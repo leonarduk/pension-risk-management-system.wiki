@@ -8,4 +8,4 @@ Kanban
 https://huboard.com/leonarduk/pension-risk-management-system/
 
 Test coverage
-https://codecov.io/gh/leonarduk/pension-risk-management-system
+https://app.codecov.io/gh/leonarduk/pension-risk-management-system
