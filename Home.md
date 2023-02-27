@@ -2,7 +2,7 @@ Technical Debt
 https://www.codacy.com/app/github_65/pension-risk-management-system/dashboard?bid=4489654
 
 CI Server
-https://www.travis-ci.com/github/leonarduk/pension-risk-management-system
+https://github.com/leonarduk/pension-risk-management-system/actions/workflows/maven.yml
 
 Kanban
 https://huboard.com/leonarduk/pension-risk-management-system/
