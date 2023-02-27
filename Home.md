@@ -1,5 +1,5 @@
 Technical Debt
-https://www.codacy.com/app/github_65/pension-risk-management-system/dashboard?bid=4489654
+https://app.codacy.com/gh/leonarduk/pension-risk-management-system/dashboard
 
 CI Server
 https://github.com/leonarduk/pension-risk-management-system/actions/workflows/maven.yml
